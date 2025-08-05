@@ -1,0 +1,224 @@
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px;
+      position: relative;
+  
+    }
+
+    .lod {
+      display: flex;
+      gap: 30px;
+      justify-content: space-between;
+      padding-left: 1%;
+      margin-right: 490px;
+    }
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .mobile-menu-icon {
+      display: none;
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    .lod h2 {
+      margin: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      padding: 6px 8px;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: white;
+      list-style: none;
+      padding: 10px 12px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      min-width: 150px;
+      z-index: 1000;
+    }
+
+    .dropdown:hover .dropdown-menu {
+      display: block;
+    }
+
+    .dropdown-menu li {
+      padding: 10px;
+      font-size: 14px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .long {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .long button {
+      padding: 10px 20px;
+      background-color: black;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .sherrif {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 20px;
+      gap: 140px;
+      padding-right: 100px;
+      padding-top: 30px;
+    }
+
+    .text {
+      max-width: 400px;
+    }
+
+    .text h1 {
+      font-size: 49px;
+      margin: 0 0px 40px;
+      font-weight: bold;
+    }
+
+    .text p {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 50px;
+    }
+
+    .text button {
+      padding: 12px 24px;
+      font-size: 16px;
+      background-color: black;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .nuru img {
+      max-width: 500px;
+      height: 450px;
+    }
+
+    .najib {
+      padding-top: 40px;
+      gap: 30px;
+    }
+    .najib img{
+      width: 70px;
+      height: 20px;
+       justify-content: space-between;
+      padding: 7px;
+    }
+
+     .mobile-menu-icon {
+      display: none;
+      font-size: 26px;
+      cursor: pointer;
+    }
+
+    .mobile-nav {
+      display: none;
+      flex-direction: column;
+      background-color: white;
+      padding: 20px;
+      position: absolute;
+      top: 70px;
+      left: 0;
+      width: 100%;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .mobile-nav.active {
+      display: flex;
+    }
+
+    .mobile-nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .mobile-nav ul li {
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+    } 
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .lod,
+      .long {
+        display: none;
+      }
+
+       .mobile-menu-icon {
+        display: block;
+        align-items: end;
+        justify-content: center;
+      } 
+      .sherrif {
+        flex-direction: column-reverse;
+        padding: 20px;
+        gap: 20px;
+        text-align: center;
+      }
+
+      .nuru img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .text h1 {
+        font-size: 32px;
+        display: flex;
+        gap: 10px;
+        text-align: center;
+        margin-left: 25px;
+      }
+
+      .text p {
+        font-size: 18px;
+    }
+  }
